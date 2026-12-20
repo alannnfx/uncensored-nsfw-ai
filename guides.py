@@ -3,7 +3,7 @@ SDXL_FORGE="Forge Neo (easiest) or ComfyUI"
 FEAT=[
 dict(id="lustify",name="Lustify SDXL",kind="Image, realistic",imgs=["feat-lustify-1","feat-lustify-2","feat-lustify-3"],
  link="https://civitai.com/models/573152",linklabel="civitai.com/models/573152",
- what="A photoreal SDXL checkpoint built for adult photos of women from day one. Skin, light and bodies look like real photos, and it needs very little prompt work. It can also do normal SFW photos.",
+ what="A photoreal SDXL checkpoint built for adult photos of women from day one. Skin, light and bodies look like real photos, and it needs very little prompt work. It can also do normal SFW photos. Gallery previews on this page stay non-explicit.",
  vram="SDXL version (ZENITH V9): 8 GB VRAM is comfy, 6 GB works in Forge. The newer v10 (Krea 2) is bigger: Q4 GGUF for 8 GB, fp8 for 12 GB, full for 24 GB.",
  ui="Forge Neo or ComfyUI for the SDXL file. ComfyUI for the v10 Krea 2 files.",
  steps=["Install Forge Neo or ComfyUI (links in the Local UI list below).","On the Civitai page pick the ZENITH (V9) SDXL version and download lustify_v9_finalsdxl_.safetensors (about 6.8 GB). You need a free Civitai account with mature content on.","Forge: put it in models/Stable-diffusion. ComfyUI: put it in models/checkpoints.","Restart or press refresh, then pick Lustify in the checkpoint menu.","Set the settings below, type your prompt and press Generate."],

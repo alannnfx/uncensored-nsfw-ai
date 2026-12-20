@@ -13,7 +13,8 @@ post-quantum encryption for prompts and outputs is in progress. it uses ml-kem (
 
 ## What's in this repo
 
-- Current build script and data: `build3.py`, `entries.py`, `guides.py`, plus the CSS/JS they load (`ab3.css`, `style2.css`, `type3.css`, `ads.js`, `app2.js`, `split3.js`, `motion.css`, `motion.js`, `typo.css`, `typo.js`)
+- Current build script and data: `build3.py`, `entries.py`, `guides.py`, plus the CSS/JS they load (`ab3.css`, `style2.css`, `type3.css`, `refresh.css`, `ads.js`, `app2.js`, `split3.js`, `motion.css`, `motion.js`, `typo.css`, `typo.js`)
+- `make_cards.py` regenerates the abstract card previews in `site/media/`
 - Catalog data: `cand.json`, `cand3.json`, `cand4.json`, `feat-sources.json`, `hf-sources.json`, `links.txt`, `links3.txt`, `urls.txt`, and Hugging Face metadata under `hf/`
 - Shared “Made by” assets in `assets/madeby/`
 - The current built site in `site/` (HTML, ads.txt, terms, and media)
